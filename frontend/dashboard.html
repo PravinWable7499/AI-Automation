@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sales Automation | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo">AI SALES AI</div>
+
+        <div class="menu-title">MAIN MENU</div>
+        <a class="menu-item active" href="#" data-view="dashboard">Dashboard</a>
+        <a class="menu-item" href="#" data-view="agent-monitoring">AI Agent Monitoring</a>
+        <a class="menu-item" href="#" data-view="activities">Agent Activities</a>
+
+        <div class="menu-title">BUYER & LEAD MANAGEMENT</div>
+        <a class="menu-item" href="#" data-view="buyer-discovery">Buyer Discovery</a>
+        <a class="menu-item" href="#" data-view="companies">Companies</a>
+        <a class="menu-item" href="#" data-view="contacts">Contacts</a>
+        <a class="menu-item" href="#" data-view="leads">Leads</a>
+
+        <div class="menu-title">COMMUNICATION</div>
+        <a class="menu-item" href="#" data-view="email-campaigns">Email Campaigns</a>
+        <a class="menu-item" href="#" data-view="whatsapp-campaigns">WhatsApp Campaigns</a>
+        <a class="menu-item" href="#" data-view="followups">Follow-ups</a>
+        <a class="menu-item" href="#" data-view="voice-calling">AI Voice Calling</a>
+
+        <div class="menu-title">SALES MANAGEMENT</div>
+        <a class="menu-item" href="#" data-view="quotations">Quotations</a>
+        <a class="menu-item" href="#" data-view="approvals">Approval Center</a>
+        <a class="menu-item" href="#" data-view="deals">Deals</a>
+        <a class="menu-item" href="#" data-view="purchase-orders">Purchase Orders</a>
+
+        <div class="menu-title">ANALYTICS & SYSTEM</div>
+        <a class="menu-item" href="#" data-view="reports">Reports & Analytics</a>
+        <a class="menu-item" href="#" data-view="agent-management">AI Agent Management</a>
+        <a class="menu-item" href="#" data-view="user-management">User Management</a>
+        <a class="menu-item" href="#" data-view="audit-logs">Audit Logs</a>
+        <a class="menu-item" href="#" data-view="settings">System Settings</a>
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2 id="topbarTitle">Admin Dashboard</h2>
+                <p>AI Agentic B2B Sales Automation System</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">A</div>
+                <div>
+                    <strong id="userName">Loading...</strong>
+                    <small id="userRole">Admin</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD OVERVIEW -->
+        <div id="dashboardView">
+
+            <section class="welcome">
+                <h2>Welcome Back, <span id="welcomeName">Admin</span>!</h2>
+                <p>Monitor your AI agents and manage the complete sales operations.</p>
+            </section>
+
+            <section class="stats-grid">
+                <div class="stat-card"><p>Total Companies Discovered</p><h2>--</h2><small>Buyer discovery records</small></div>
+                <div class="stat-card"><p>Total Qualified Leads</p><h2>--</h2><small>Qualified potential buyers</small></div>
+                <div class="stat-card"><p>Interested Buyers</p><h2>--</h2><small>Interested prospects</small></div>
+                <div class="stat-card"><p>Emails Sent</p><h2>--</h2><small>Email communication</small></div>
+                <div class="stat-card"><p>WhatsApp Messages Sent</p><h2>--</h2><small>WhatsApp communication</small></div>
+                <div class="stat-card"><p>Buyer Response Rate</p><h2>--</h2><small>Customer response percentage</small></div>
+                <div class="stat-card"><p>Calls Completed</p><h2>--</h2><small>AI voice calling activity</small></div>
+                <div class="stat-card"><p>Quotations Generated</p><h2>--</h2><small>AI-generated quotations</small></div>
+                <div class="stat-card"><p>Quotations Awaiting Approval</p><h2>--</h2><small>Management approval required</small></div>
+                <div class="stat-card"><p>Deals in Negotiation</p><h2>--</h2><small>Active sales negotiations</small></div>
+                <div class="stat-card"><p>Closed Deals</p><h2>--</h2><small>Successfully completed deals</small></div>
+                <div class="stat-card"><p>Expected Sales Revenue</p><h2>--</h2><small>Expected business value</small></div>
+            </section>
+
+            <section class="bottom-grid">
+                <div class="panel">
+                    <h3>AI Agent Monitoring</h3>
+                    <p>Monitor the execution status of all specialized AI agents.</p>
+                    <div class="activity"><p>Buyer Discovery Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>Lead Enrichment Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>Lead Qualification Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>Email & WhatsApp Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>Automatic Follow-up Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>AI Voice Calling Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>AI Quotation Agent</p><span>Not Started</span></div>
+                    <div class="activity"><p>Negotiation & Deal Agent</p><span>Not Started</span></div>
+                </div>
+
+                <div class="panel">
+                    <h3>Recent AI Activities</h3>
+                    <p>Latest activities performed by the AI agents.</p>
+                    <div class="activity"><p>Buyer Discovery</p><span>No activity yet</span></div>
+                    <div class="activity"><p>Lead Enrichment</p><span>No activity yet</span></div>
+                    <div class="activity"><p>Email Outreach</p><span>No activity yet</span></div>
+                    <div class="activity"><p>Follow-up Automation</p><span>No activity yet</span></div>
+                    <div class="activity"><p>Quotation Generation</p><span>No activity yet</span></div>
+                </div>
+            </section>
+
+            <section class="bottom-grid">
+                <div class="panel">
+                    <h3>Pending Management Approvals</h3>
+                    <p>Review AI-generated commercial documents before delivery.</p>
+                    <div class="activity"><p>Pending Quotations</p><span>--</span></div>
+                    <div class="activity"><p>Quotation Revisions</p><span>--</span></div>
+                    <div class="activity"><p>Price Negotiation Requests</p><span>--</span></div>
+                </div>
+
+                <div class="panel">
+                    <h3>Sales Pipeline Overview</h3>
+                    <div class="activity"><p>New Leads</p><span>--</span></div>
+                    <div class="activity"><p>Qualified Leads</p><span>--</span></div>
+                    <div class="activity"><p>Interested Buyers</p><span>--</span></div>
+                    <div class="activity"><p>Quotation Sent</p><span>--</span></div>
+                    <div class="activity"><p>Negotiation</p><span>--</span></div>
+                    <div class="activity"><p>Purchase Order Received</p><span>--</span></div>
+                    <div class="activity"><p>Closed Won</p><span>--</span></div>
+                </div>
+            </section>
+
+            <section class="bottom-grid">
+                <div class="panel">
+                    <h3>Agent Execution Summary</h3>
+                    <div class="activity"><p>Total Agent Tasks</p><span>--</span></div>
+                    <div class="activity"><p>Completed Tasks</p><span>--</span></div>
+                    <div class="activity"><p>Running Tasks</p><span>--</span></div>
+                    <div class="activity"><p>Failed Tasks</p><span>--</span></div>
+                </div>
+
+                <div class="panel">
+                    <h3>System Notifications</h3>
+                    <div class="activity"><p>Agent Errors</p><span>--</span></div>
+                    <div class="activity"><p>Integration Status</p><span>Not Connected</span></div>
+                    <div class="activity"><p>Background Processing</p><span>Not Started</span></div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- OTHER MODULE VIEWS ARE RENDERED HERE -->
+        <section id="moduleView" class="module-view" hidden></section>
+
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
